@@ -16,6 +16,11 @@ app.use(express.json());
 // API routes
 app.use("/api/acp", acpRoutes);
 
+// Health check
+app.get("/api/health", (req, res) => {
+  res.json({ status: "ok", app: "cancer-prevention-dashboard", timestamp: new Date().toISOString() });
+});
+
 // Serve React build in production
 const clientDist = path.join(__dirname, "..", "client", "dist");
 if (fs.existsSync(clientDist)) {

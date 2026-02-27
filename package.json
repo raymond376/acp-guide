@@ -1,7 +1,7 @@
 {
-  "name": "acp-guide",
+  "name": "cancer-prevention-dashboard",
   "version": "1.0.0",
-  "description": "Advance Care Planning Guide - Full Stack Application",
+  "description": "Cancer Prevention Dashboard - Evidence-based risk factors & prevention strategies",
   "private": true,
   "scripts": {
     "dev": "concurrently \"npm run dev:server\" \"npm run dev:client\"",

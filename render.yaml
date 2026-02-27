@@ -1,6 +1,6 @@
 services:
   - type: web
-    name: acp-guide
+    name: cancer-prevention-dashboard
     runtime: node
     buildCommand: npm run build
     startCommand: npm start
