@@ -1,0 +1,30 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm install)",
+      "Bash(where npm)",
+      "Bash(where node)",
+      "Bash(cmd.exe /c \"where npm\")",
+      "Bash(cmd.exe /c \"where node\")",
+      "Bash(export PATH=\"$PATH:/c/Program Files/nodejs:/c/Users/rraym/AppData/Roaming/npm\")",
+      "Bash(npm --version)",
+      "Bash(node --version)",
+      "Bash(cmd.exe /c \"node --version\")",
+      "Bash(powershell.exe -Command \"Get-Command node -ErrorAction SilentlyContinue | Select-Object -ExpandProperty Source\")",
+      "Bash(powershell.exe -NoProfile -Command \"node --version\")",
+      "Bash(powershell.exe -NoProfile -Command \"winget --version\")",
+      "Bash(powershell.exe -NoProfile -Command \"winget install OpenJS.NodeJS.LTS --accept-package-agreements --accept-source-agreements\")",
+      "Bash(export PATH=\"$PATH:/c/Program Files/nodejs\")",
+      "Bash(node -e \"fetch\\(''http://localhost:3001/api/acp''\\).then\\(r=>r.json\\(\\)\\).then\\(d=>console.log\\(''API response:'', JSON.stringify\\(d\\)\\)\\).catch\\(e=>console.error\\(''Error:'', e.message\\)\\)\")",
+      "Bash(node -e \":*)",
+      "Bash(node -e \"fetch\\(''http://localhost:3001/api/acp/1''\\).then\\(r=>r.json\\(\\)\\).then\\(d=>console.log\\(''Plan:'', JSON.stringify\\(d, null, 2\\)\\)\\).catch\\(e=>console.error\\(''Error:'', e.message\\)\\)\")",
+      "Bash(node -e \"fetch\\(''http://localhost:3001/api/acp/1'', {method:''DELETE''}\\).then\\(r=>r.json\\(\\)\\).then\\(d=>console.log\\(d\\)\\)\")",
+      "Bash(node -e \"fetch\\(''http://localhost:5173''\\).then\\(r=>console.log\\(''Vite status:'', r.status, r.ok ? ''OK'' : ''FAIL''\\)\\).catch\\(e=>console.error\\(''Error:'', e.message\\)\\)\")",
+      "Bash(node -e \"fetch\\(''http://localhost:3001/api/acp''\\).then\\(r=>r.json\\(\\)\\).then\\(d=>console.log\\(JSON.stringify\\(d\\)\\)\\)\")",
+      "Bash(powershell.exe -NoProfile -Command \"Get-Process -Name node -ErrorAction SilentlyContinue | Stop-Process -Force\")",
+      "Bash(npx vite build)",
+      "Bash(git init)",
+      "Bash(git add -A)"
+    ]
+  }
+}
